@@ -38,14 +38,14 @@
     "Contributor": "miquelduranfrigola",
     "Incorporation Date": "2021-09-14",
     "Last Packaging Date": "2026-10-07",
-    "Release": "v2.1.2",
+    "Release": "v1.0.0",
     "S3": "https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos8h6g.zip",
     "DockerHub": "https://hub.docker.com/r/ersiliaos/eos8h6g",
     "Docker Architecture": [
         "AMD64",
         "ARM64"
     ],
-    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos8h6g_v2.sif",
+    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos8h6g_v1.sif",
     "Model Size": 1.0,
     "Environment Size": 505.0,
     "Image Size": 460.5,
