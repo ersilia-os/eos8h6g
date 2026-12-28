@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos8h6g",
+  "slug": "avalon",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "RDKit Avalon fingerprint: structural features hashed into 1024 bits; deterministic, nothing fitted.",
+      "evidence": "model/framework/code/main.py: pyAvalonTools.GetAvalonFP(nBits=1024); AvalonToolkit 2.0.5-pre.3 common/ssmatch.c SetFingerprintBits opens no file; no model/checkpoints folder (the root checkpoints folder holds only README.md)",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and provenance.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
